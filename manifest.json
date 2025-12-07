@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Get Your Sh*t Done! Extension",
   "version": "1.0",
-  "permissions": ["tabs", "activeTab", "scripting", "storage"],
+  "permissions": ["tabs", "activeTab", "scripting", "storage", "alarms"],
   "background": {
     "scripts": ["background.js"]
   },
